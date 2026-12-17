@@ -26,15 +26,15 @@
     },
     {
       tags: ['who', 'olga', 'about', 'introduce', 'overview', 'summary'],
-      answer: `Olga is a Full-Stack Software Developer based in Kigali, Rwanda, currently finishing her B.Sc. in Software Engineering at the Adventist University of Central Africa (AUCA), graduating November 2026. She builds production-grade web and mobile applications, has shipped work used by 5,000+ active users, and is passionate about turning ideas into clean, reliable software.`
+      answer: `Olga is a software engineer in Kigali who is interested in applied machine learning, research, and building useful software. She enjoys working with others, sharing ideas, and learning from feedback. Her experience includes Android applications used by more than 5,000 people.`
     },
     {
       tags: ['education', 'degree', 'university', 'study', 'auca', 'school', 'gashora', 'coursework', 'academic'],
       answer: `**Education**\n\n🎓 **Adventist University of Central Africa (AUCA)**\n   B.Sc. Software Engineering — Expected Nov 2026\n   Relevant coursework: OOP, Data Structures, Databases, System Design, Full-Stack Development, Software Project Management\n   Capstone: IT system for Rwanda's school feeding policy\n\n🏫 **Gashora Girls Academy of Science & Technology**\n   High School Diploma (Jan 2019 – Jun 2022) — GPA: 4.0`
     },
     {
-      tags: ['experience', 'work', 'job', 'role', 'engineer', 'intern', 'trainee', 'auca innovation', 'caystard', 'thegym', 'employed'],
-      answer: `**Work Experience**\n\n1️⃣ **AUCA Innovation Center** — Full-Stack Engineer (Aug 2024 – Jul 2025, Kigali)\n   • Built an IT system supporting Rwanda's national school feeding policy\n   • Developed a School Dropout Reduction System using attendance analytics & automated alerts\n   • Led community outreach with Mastercard Foundation visiting 10 secondary schools\n\n2️⃣ **Caystard Group Ltd** — Software Developer Intern (Jun–Nov 2025, Remote)\n   • Designed & deployed 4+ critical features for Android apps serving 5,000+ users\n   • Achieved 97% test coverage for responsive UI components\n   • Reduced app load time by 15% through performance optimisation\n\n3️⃣ **TheGYM** — Software Development Trainee (Nov 2024 – Dec 2025, Kigali)\n   • 12-month traineeship working on real-world projects under international mentorship\n\n4️⃣ **AUCA** — IT Campus Librarian (Jan 2023 – Present)\n   • Managed digital library resources and implemented tools to automate routine tasks`
+      tags: ['experience', 'work', 'job', 'role', 'engineer', 'intern', 'teaching assistant', 'big data analytics', 'auca innovation', 'caystard', 'sunbird ai', 'employed'],
+      answer: `**Professional Experience**\n\n1️⃣ **AUCA Innovation Center** — Full Stack Engineer (2024–2026)\n   • Built a Java and Spring Boot school feeding system to track meal distribution and automate reporting\n   • Built a dropout reduction system that uses attendance and performance data to alert staff about at-risk students\n\n2️⃣ **Adventist University of Central Africa (AUCA)** — Teaching Assistant, Big Data Analytics (2025)\n   • Led office hours and lab walkthroughs, helping students debug assignments and projects\n   • Graded coursework and gave feedback on methodology and code\n   • Helped prepare datasets, coding exercises, and lab materials\n\n3️⃣ **Caystard Group Ltd, Remote** — Software Developer Intern (2025)\n   • Shipped 4+ Kotlin features for high-traffic Android apps using RESTful APIs, with 97% test coverage\n   • Cut app load time by 15% and debugged complex modules in an app with 5,000+ active users\n\n4️⃣ **Sunbird AI, Kampala (Remote)** — Summer Intern (2023)\n   • Developed and trained a language identification model using supervised machine learning\n   • Cleaned and uploaded 5,000+ sentences of Acholi and Luganda text-to-speech audio data`
     },
     {
       tags: ['skill', 'technology', 'tech stack', 'language', 'framework', 'tool', 'programming', 'technical'],
@@ -62,7 +62,7 @@
     },
     {
       tags: ['available', 'hire', 'open to', 'opportunity', 'freelance', 'full-time', 'part-time', 'remote', 'relocate'],
-      answer: `Olga is currently **open to new opportunities** — full-time roles, internships, and freelance/contract projects in full-stack development, mobile, or data engineering. She can work remotely or on-site in Kigali. You can book a call at wa.me/250780613479 or email uwayoolga@gmail.com.`
+      answer: `Olga is currently **open to new opportunities** — full-time roles, internships, and freelance/contract projects in full-stack engineering, mobile, or data engineering. She can work remotely or on-site in Kigali. You can book a call at wa.me/250780613479 or email uwayoolga@gmail.com.`
     },
     {
       tags: ['java', 'spring', 'backend'],
